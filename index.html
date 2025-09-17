@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section class="todo">
+    <h2>My Todo List</h2>
+
+    <div class="input">
+      <input
+        type="text"
+        id="todoInput"
+        class="input-field"
+        placeholder="Add a new task..."
+      />
+      <button class="btn" id="addBtn">Add</button>
+    </div>
+
+    <ul id="todoList"></ul>
+
+    <div class="feature-buttons">
+      <button class="btn" id="deleteButton">🗑️ Clear All</button>
+      <button class="btn" id="themeToggle">🌓 Toggle Theme</button>
+    </div>
+
+    <div class="footer">
+      <p>Total Tasks: <span id="todoCount">0</span></p>
+      <p class="made-by">Made by: <strong class="author">Murodjon Eshnazarov</strong></p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
